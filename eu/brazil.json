@@ -1,0 +1,107 @@
+{
+ "source": "ONS Energia Agora, balanco energetico (Operador Nacional do Sistema Eletrico)",
+ "fetched": "2026-12-12T16:26:54+00:00",
+ "at": "2026-12-12T13:25:00-03:00",
+ "subsystems": {
+  "SE": {
+   "name": "Southeast / Centre-West",
+   "load": 52599.0,
+   "import": 4503.5,
+   "export": 3453.9,
+   "generation": {
+    "hydro": 15074.2,
+    "thermal": 3527.1,
+    "wind": 1.5,
+    "nuclear": 1356.7,
+    "solar": 7921.7,
+    "distributed": 17081.0,
+    "itaipu": 6587.3
+   }
+  },
+  "S": {
+   "name": "South",
+   "load": 16295.0,
+   "import": 3457.3,
+   "export": 0.0,
+   "generation": {
+    "hydro": 5686.9,
+    "thermal": 1088.7,
+    "wind": 476.0,
+    "nuclear": 0.0,
+    "solar": 1.0,
+    "distributed": 5585.1
+   }
+  },
+  "NE": {
+   "name": "Northeast",
+   "load": 15320.3,
+   "import": 0.0,
+   "export": 5597.8,
+   "generation": {
+    "hydro": 1967.4,
+    "thermal": 553.8,
+    "wind": 4857.4,
+    "nuclear": 0.0,
+    "solar": 7312.6,
+    "distributed": 6226.8
+   }
+  },
+  "N": {
+   "name": "North",
+   "load": 9378.7,
+   "import": 1094.4,
+   "export": 0.0,
+   "generation": {
+    "hydro": 3084.3,
+    "thermal": 2493.8,
+    "wind": 264.3,
+    "nuclear": 0.0,
+    "solar": 2.0,
+    "distributed": 2439.9
+   }
+  }
+ },
+ "flows": [
+  {
+   "id": "internacional_sul",
+   "from": "INT",
+   "to": "S",
+   "mw": 3.4
+  },
+  {
+   "id": "sul_sudeste",
+   "from": "S",
+   "to": "SE",
+   "mw": -3453.9
+  },
+  {
+   "id": "sudeste_nordeste",
+   "from": "SE",
+   "to": "NE",
+   "mw": -2668.0
+  },
+  {
+   "id": "sudeste_norteFic",
+   "from": "SE",
+   "to": "IMP",
+   "mw": -1835.5
+  },
+  {
+   "id": "norte_norteFic",
+   "from": "N",
+   "to": "IMP",
+   "mw": -1094.4
+  },
+  {
+   "id": "norteFic_nordeste",
+   "from": "IMP",
+   "to": "NE",
+   "mw": -2929.9
+  }
+ ],
+ "international": {
+  "argentina": -3.2,
+  "paraguai": 0.0,
+  "uruguai": -0.2
+ }
+}
