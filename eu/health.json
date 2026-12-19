@@ -1,0 +1,10 @@
+{
+ "fetched": "2026-12-19T21:22:33+00:00",
+ "entsoe_requests": {
+  "200": 263,
+  "no data": 4
+ },
+ "countries": 32,
+ "borders": 79,
+ "price_zones": 43
+}
