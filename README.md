@@ -47,6 +47,7 @@ uv run python scripts/build_eu_day.py 2026-09-24   # one day for the time-lapse
 
 ## Documentation
 
+- [Architecture](ARCHITECTURE.md)
 - [Plan](PLAN.md)
 - [Engineering conventions](CLAUDE.md)
 - [Data sources](docs/DATA_SOURCES.md)

@@ -30,6 +30,7 @@ number is passthrough from a named source or computed in a build script ([[rules
   LangGraph agent and MCP server on AWS Lambda. See [[agent-backend]].
 
 ## Docs
+`ARCHITECTURE.md` (the whole system for a new reader: diagrams, request flow, security, trade-offs),
 `docs/DATA_SOURCES.md` (every file and source), `docs/DATA_LAKE.md`, `docs/AGENT.md`,
 `docs/VISUALIZATION.md` (the owner's map design and its state), `docs/VIDEO.md`, `docs/COVERAGE.md`,
 `docs/tasks/` (cloud briefs), `PLAN.md` (phases).
