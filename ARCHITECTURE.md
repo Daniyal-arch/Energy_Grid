@@ -307,7 +307,7 @@ behaviour are bounded and each node can be tested alone with a scripted fake mod
 
 ```mermaid
 flowchart TB
-    START((start)) --> guard["guard<br/>body size, daily spend cap"]
+    START(("start")) --> guard["guard<br/>body size, daily spend cap"]
     guard -->|over cap| finish
     guard --> quick{"quick<br/>regex match to a SQL template?"}
     quick -->|"match: no model call"| grounding
@@ -321,7 +321,7 @@ flowchart TB
     cartographer --> grounding["grounding<br/>every number in the answer<br/>must appear in tool data"]
     grounding -->|"unfound numbers, 1 repair round"| analyst
     grounding --> finish["finish<br/>sources, cost, run record, metrics"]
-    finish --> END((end))
+    finish --> DONE(("done"))
 ```
 
 Design points worth explaining:
@@ -381,7 +381,7 @@ sequenceDiagram
     G->>M: cartographer: MapSpec
     G->>G: grounding check
     G-->>B: SSE done {answer, mapspec, sources, cost, suggestions}
-    Note over B,L: Reconnect: GET /api/ask/{run}/stream with Last-Event-ID resumes;<br/>POST /api/ask/{run}/cancel stops the run
+    Note over B,L: Reconnect: GET /api/ask/{run}/stream with Last-Event-ID resumes,<br/>POST /api/ask/{run}/cancel stops the run
 ```
 
 The graph runs as its own task and writes into a buffer (`app/live_runs.py`). A dropped
