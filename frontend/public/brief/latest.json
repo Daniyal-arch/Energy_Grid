@@ -1,15 +1,15 @@
 {
  "title": "InfraAtlas weekly brief",
- "built": "2026-12-23T14:58:20+00:00",
+ "built": "2026-12-30T15:18:07+00:00",
  "week": [
+  "2026-12-22",
+  "2026-12-28"
+ ],
+ "previous_week": [
   "2026-12-15",
   "2026-12-21"
  ],
- "previous_week": [
-  "2026-12-08",
-  "2026-12-14"
- ],
- "week_label": "2026-12-15 to 2026-12-21",
+ "week_label": "2026-12-22 to 2026-12-28",
  "method": "Fixed templates over the app's data files, no language model. Weekly mean = mean of the 15-minute day-ahead prices of the seven days (zones with prices in at least 95 % of the slots of both weeks). Outages, queues and US capacity are compared with the previous brief's stored figures.",
  "templates": {
   "price_rise": "The {rank}largest weekly rise in the mean day-ahead price was in {zone}: {prev} to {now} EUR/MWh ({delta:+} EUR/MWh).",
@@ -42,14 +42,14 @@
    "sentences": [
     {
      "template": "price_zones",
-     "text": "35 bidding zones had prices in at least 95 % of the 15-minute slots of both weeks; the weekly mean is the mean of those prices.",
+     "text": "34 bidding zones had prices in at least 95 % of the 15-minute slots of both weeks; the weekly mean is the mean of those prices.",
      "values": {
-      "n": 35,
+      "n": 34,
       "cov": 95
      },
      "source": "ENTSO-E Transparency Platform, A44 day-ahead prices, the app's day archive",
      "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-days/eu/day/index.json",
-     "as_of": "days 2026-12-08 to 2026-12-21"
+     "as_of": "days 2026-12-15 to 2026-12-28"
     },
     {
      "template": "no_change",
@@ -59,49 +59,49 @@
      },
      "source": "ENTSO-E Transparency Platform, A44 day-ahead prices, the app's day archive",
      "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-days/eu/day/index.json",
-     "as_of": "days 2026-12-08 to 2026-12-21"
+     "as_of": "days 2026-12-15 to 2026-12-28"
     },
     {
      "template": "price_fall",
-     "text": "The largest weekly fall in the mean day-ahead price was in BG: 324.02 to 239.94 EUR/MWh (-84.08 EUR/MWh).",
+     "text": "The largest weekly fall in the mean day-ahead price was in AT: 217.69 to 129.23 EUR/MWh (-88.46 EUR/MWh).",
      "values": {
       "rank": "",
-      "zone": "BG",
-      "prev": "324.02",
-      "now": "239.94",
-      "delta": -84.08
+      "zone": "AT",
+      "prev": "217.69",
+      "now": "129.23",
+      "delta": -88.46
      },
      "source": "ENTSO-E Transparency Platform, A44 day-ahead prices, the app's day archive",
      "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-days/eu/day/index.json",
-     "as_of": "days 2026-12-08 to 2026-12-21"
+     "as_of": "days 2026-12-15 to 2026-12-28"
     },
     {
      "template": "price_fall",
-     "text": "The second largest weekly fall in the mean day-ahead price was in AL: 345.15 to 265.19 EUR/MWh (-79.96 EUR/MWh).",
+     "text": "The second largest weekly fall in the mean day-ahead price was in SI: 212.91 to 128.35 EUR/MWh (-84.56 EUR/MWh).",
      "values": {
       "rank": "second ",
-      "zone": "AL",
-      "prev": "345.15",
-      "now": "265.19",
-      "delta": -79.96
+      "zone": "SI",
+      "prev": "212.91",
+      "now": "128.35",
+      "delta": -84.56
      },
      "source": "ENTSO-E Transparency Platform, A44 day-ahead prices, the app's day archive",
      "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-days/eu/day/index.json",
-     "as_of": "days 2026-12-08 to 2026-12-21"
+     "as_of": "days 2026-12-15 to 2026-12-28"
     },
     {
      "template": "price_fall",
-     "text": "The third largest weekly fall in the mean day-ahead price was in RS: 322.34 to 247.96 EUR/MWh (-74.38 EUR/MWh).",
+     "text": "The third largest weekly fall in the mean day-ahead price was in SE4: 163.22 to 78.95 EUR/MWh (-84.27 EUR/MWh).",
      "values": {
       "rank": "third ",
-      "zone": "RS",
-      "prev": "322.34",
-      "now": "247.96",
-      "delta": -74.38
+      "zone": "SE4",
+      "prev": "163.22",
+      "now": "78.95",
+      "delta": -84.27
      },
      "source": "ENTSO-E Transparency Platform, A44 day-ahead prices, the app's day archive",
      "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-days/eu/day/index.json",
-     "as_of": "days 2026-12-08 to 2026-12-21"
+     "as_of": "days 2026-12-15 to 2026-12-28"
     }
    ]
   },
@@ -114,27 +114,27 @@
    "sentences": [
     {
      "template": "price_high",
-     "text": "The highest 15-minute day-ahead price of the week was 605.55 EUR/MWh in RO at 2026-12-16 15:00 UTC.",
+     "text": "The highest 15-minute day-ahead price of the week was 700.00 EUR/MWh in AL at 2026-12-28 20:00 UTC.",
      "values": {
-      "eur": "605.55",
-      "zone": "RO",
-      "at": "2026-12-16 15:00 UTC"
+      "eur": "700.00",
+      "zone": "AL",
+      "at": "2026-12-28 20:00 UTC"
      },
      "source": "ENTSO-E Transparency Platform, A44 day-ahead prices",
-     "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-days/eu/day/2026-12-16.json",
-     "as_of": "2026-12-16"
+     "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-days/eu/day/2026-12-28.json",
+     "as_of": "2026-12-28"
     },
     {
      "template": "price_low",
-     "text": "The lowest 15-minute day-ahead price of the week was 0.00 EUR/MWh in ES at 2026-12-20 10:45 UTC.",
+     "text": "The lowest 15-minute day-ahead price of the week was -50.39 EUR/MWh in PL at 2026-12-26 23:30 UTC.",
      "values": {
-      "eur": "0.00",
-      "zone": "ES",
-      "at": "2026-12-20 10:45 UTC"
+      "eur": "-50.39",
+      "zone": "PL",
+      "at": "2026-12-26 23:30 UTC"
      },
      "source": "ENTSO-E Transparency Platform, A44 day-ahead prices",
-     "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-days/eu/day/2026-12-20.json",
-     "as_of": "2026-12-20"
+     "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-days/eu/day/2026-12-27.json",
+     "as_of": "2026-12-26"
     },
     {
      "template": "no_year_record",
@@ -145,7 +145,7 @@
      },
      "source": "ENTSO-E Transparency Platform, A44 day-ahead prices (the week's day files) and prices.json (twelve months)",
      "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-days/eu/prices.json",
-     "as_of": "2026-12-02 (prices.json), 2026-12-21 (day files)"
+     "as_of": "2026-12-02 (prices.json), 2026-12-28 (day files)"
     }
    ]
   },
@@ -166,36 +166,36 @@
    "sentences": [
     {
      "template": "offline_now",
-     "text": "84,957.9 MW of generation was reported offline: 58,225.4 MW planned and 26,732.5 MW forced (sum of the units reporting).",
+     "text": "95,148.5 MW of generation was reported offline: 63,878 MW planned and 31,270.5 MW forced (sum of the units reporting).",
      "values": {
-      "mw": "84,957.9",
-      "planned": "58,225.4",
-      "forced": "26,732.5"
+      "mw": "95,148.5",
+      "planned": "63,878",
+      "forced": "31,270.5"
      },
      "source": "ENTSO-E Transparency Platform, A80 unavailability of generation units",
      "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-data/eu/outages.json",
-     "as_of": "2026-12-23 11:45 UTC"
+     "as_of": "2026-12-30 10:54 UTC"
     },
     {
      "template": "offline_change",
-     "text": "The week before, the brief read 96,884.9 MW offline (-11927.0 MW).",
+     "text": "The week before, the brief read 84,957.9 MW offline (+10190.6 MW).",
      "values": {
-      "prev": "96,884.9",
-      "delta": -11927.0
+      "prev": "84,957.9",
+      "delta": 10190.6
      },
      "source": "ENTSO-E Transparency Platform, A80 unavailability of generation units (the previous brief)",
      "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-data/eu/outages.json",
-     "as_of": "2026-12-16"
+     "as_of": "2026-12-23"
     },
     {
      "template": "offline_top",
-     "text": "Most offline: IT 20,371 MW, FR 17,588.6 MW, DE 8,882 MW.",
+     "text": "Most offline: FR 19,731.6 MW, IT 17,830 MW, DE 15,284.5 MW.",
      "values": {
-      "list": "IT 20,371 MW, FR 17,588.6 MW, DE 8,882 MW"
+      "list": "FR 19,731.6 MW, IT 17,830 MW, DE 15,284.5 MW"
      },
      "source": "ENTSO-E Transparency Platform, A80 unavailability of generation units",
      "url": "https://raw.githubusercontent.com/Daniyal-arch/Energy_Grid/eu-data/eu/outages.json",
-     "as_of": "2026-12-23 11:45 UTC"
+     "as_of": "2026-12-30 10:54 UTC"
     }
    ]
   },
@@ -208,133 +208,133 @@
    "sentences": [
     {
      "template": "queue",
-     "text": "CAISO: 256 active requests, 73,349.7 MW (queue read 2026-12-22).",
+     "text": "CAISO: 255 active requests, 72,949.7 MW (queue read 2026-12-29).",
      "values": {
       "market": "CAISO",
-      "active": "256",
-      "mw": "73,349.7",
-      "read": "2026-12-22"
+      "active": "255",
+      "mw": "72,949.7",
+      "read": "2026-12-29"
      },
      "source": "The markets' interconnection queues (CAISO, ERCOT, MISO, SPP, ISO-NE, NYISO), read with gridstatus (MIT)",
      "url": "/data/us/queues_live.json",
-     "as_of": "2026-12-22"
+     "as_of": "2026-12-29"
     },
     {
      "template": "queue_change",
-     "text": "CAISO: -1 active requests and -200.0 MW since the previous brief (read 2026-12-16).",
+     "text": "CAISO: -1 active requests and -400.0 MW since the previous brief (read 2026-12-22).",
      "values": {
       "market": "CAISO",
       "active_delta": -1,
-      "mw_delta": -200.0,
-      "prev_read": "2026-12-16"
+      "mw_delta": -400.0,
+      "prev_read": "2026-12-22"
      },
      "source": "The markets' interconnection queues (CAISO, ERCOT, MISO, SPP, ISO-NE, NYISO), read with gridstatus (MIT)",
      "url": "/data/us/queues_live.json",
-     "as_of": "2026-12-22"
+     "as_of": "2026-12-29"
     },
     {
      "template": "queue",
-     "text": "ERCOT: 1,173 active requests, 311,871.2 MW (queue read 2026-12-22).",
+     "text": "ERCOT: 1,173 active requests, 311,871.2 MW (queue read 2026-12-29).",
      "values": {
       "market": "ERCOT",
       "active": "1,173",
       "mw": "311,871.2",
-      "read": "2026-12-22"
+      "read": "2026-12-29"
      },
      "source": "The markets' interconnection queues (CAISO, ERCOT, MISO, SPP, ISO-NE, NYISO), read with gridstatus (MIT)",
      "url": "/data/us/queues_live.json",
-     "as_of": "2026-12-22"
+     "as_of": "2026-12-29"
     },
     {
      "template": "queue_change",
-     "text": "ERCOT: +0 active requests and +0.0 MW since the previous brief (read 2026-12-16).",
+     "text": "ERCOT: +0 active requests and +0.0 MW since the previous brief (read 2026-12-22).",
      "values": {
       "market": "ERCOT",
       "active_delta": 0,
       "mw_delta": 0.0,
-      "prev_read": "2026-12-16"
+      "prev_read": "2026-12-22"
      },
      "source": "The markets' interconnection queues (CAISO, ERCOT, MISO, SPP, ISO-NE, NYISO), read with gridstatus (MIT)",
      "url": "/data/us/queues_live.json",
-     "as_of": "2026-12-22"
+     "as_of": "2026-12-29"
     },
     {
      "template": "queue",
-     "text": "MISO: 1,056 active requests, 198,953.1 MW (queue read 2026-12-22).",
+     "text": "MISO: 1,054 active requests, 198,148.1 MW (queue read 2026-12-29).",
      "values": {
       "market": "MISO",
-      "active": "1,056",
-      "mw": "198,953.1",
-      "read": "2026-12-22"
+      "active": "1,054",
+      "mw": "198,148.1",
+      "read": "2026-12-29"
      },
      "source": "The markets' interconnection queues (CAISO, ERCOT, MISO, SPP, ISO-NE, NYISO), read with gridstatus (MIT)",
      "url": "/data/us/queues_live.json",
-     "as_of": "2026-12-22"
+     "as_of": "2026-12-29"
     },
     {
      "template": "queue_change",
-     "text": "MISO: +11 active requests and -9844.8 MW since the previous brief (read 2026-12-16).",
+     "text": "MISO: -2 active requests and -805.0 MW since the previous brief (read 2026-12-22).",
      "values": {
       "market": "MISO",
-      "active_delta": 11,
-      "mw_delta": -9844.8,
-      "prev_read": "2026-12-16"
+      "active_delta": -2,
+      "mw_delta": -805.0,
+      "prev_read": "2026-12-22"
      },
      "source": "The markets' interconnection queues (CAISO, ERCOT, MISO, SPP, ISO-NE, NYISO), read with gridstatus (MIT)",
      "url": "/data/us/queues_live.json",
-     "as_of": "2026-12-22"
+     "as_of": "2026-12-29"
     },
     {
      "template": "queue",
-     "text": "SPP: 209 active requests, 53,147.9 MW (queue read 2026-12-22).",
+     "text": "SPP: 209 active requests, 53,147.9 MW (queue read 2026-12-29).",
      "values": {
       "market": "SPP",
       "active": "209",
       "mw": "53,147.9",
-      "read": "2026-12-22"
+      "read": "2026-12-29"
      },
      "source": "The markets' interconnection queues (CAISO, ERCOT, MISO, SPP, ISO-NE, NYISO), read with gridstatus (MIT)",
      "url": "/data/us/queues_live.json",
-     "as_of": "2026-12-22"
+     "as_of": "2026-12-29"
     },
     {
      "template": "queue_change",
-     "text": "SPP: +0 active requests and +0.0 MW since the previous brief (read 2026-12-16).",
+     "text": "SPP: +0 active requests and +0.0 MW since the previous brief (read 2026-12-22).",
      "values": {
       "market": "SPP",
       "active_delta": 0,
       "mw_delta": 0.0,
-      "prev_read": "2026-12-16"
+      "prev_read": "2026-12-22"
      },
      "source": "The markets' interconnection queues (CAISO, ERCOT, MISO, SPP, ISO-NE, NYISO), read with gridstatus (MIT)",
      "url": "/data/us/queues_live.json",
-     "as_of": "2026-12-22"
+     "as_of": "2026-12-29"
     },
     {
      "template": "queue",
-     "text": "ISO-NE: 50 active requests, 9,225.9 MW (queue read 2026-12-22).",
+     "text": "ISO-NE: 49 active requests, 9,205.9 MW (queue read 2026-12-29).",
      "values": {
       "market": "ISO-NE",
-      "active": "50",
-      "mw": "9,225.9",
-      "read": "2026-12-22"
+      "active": "49",
+      "mw": "9,205.9",
+      "read": "2026-12-29"
      },
      "source": "The markets' interconnection queues (CAISO, ERCOT, MISO, SPP, ISO-NE, NYISO), read with gridstatus (MIT)",
      "url": "/data/us/queues_live.json",
-     "as_of": "2026-12-22"
+     "as_of": "2026-12-29"
     },
     {
      "template": "queue_change",
-     "text": "ISO-NE: +0 active requests and +0.0 MW since the previous brief (read 2026-12-08).",
+     "text": "ISO-NE: -1 active requests and -20.0 MW since the previous brief (read 2026-12-22).",
      "values": {
       "market": "ISO-NE",
-      "active_delta": 0,
-      "mw_delta": 0.0,
-      "prev_read": "2026-12-08"
+      "active_delta": -1,
+      "mw_delta": -20.0,
+      "prev_read": "2026-12-22"
      },
      "source": "The markets' interconnection queues (CAISO, ERCOT, MISO, SPP, ISO-NE, NYISO), read with gridstatus (MIT)",
      "url": "/data/us/queues_live.json",
-     "as_of": "2026-12-22"
+     "as_of": "2026-12-29"
     },
     {
      "template": "queue",
@@ -358,7 +358,7 @@
      },
      "source": "The markets' interconnection queues (CAISO, ERCOT, MISO, SPP, ISO-NE, NYISO), read with gridstatus (MIT)",
      "url": "/data/us/queues_live.json",
-     "as_of": "2026-12-22"
+     "as_of": "2026-12-29"
     }
    ]
   },
@@ -371,15 +371,27 @@
    "sentences": [
     {
      "template": "us_added",
-     "text": "Plants in operation whose earliest unit of a fuel group entered service in 2026 (EIA-860M points with coordinates): 44,796.4 MW (sum of net summer capacity; largest: solar 20,402.4 MW, storage 12,978.2 MW, wind 8,271.9 MW).",
+     "text": "Plants in operation whose earliest unit of a fuel group entered service in 2026 (EIA-860M points with coordinates): 47,989.9 MW (sum of net summer capacity; largest: solar 22,999.5 MW, storage 13,414.7 MW, wind 8,421.9 MW).",
      "values": {
       "year": 2026,
-      "mw": "44,796.4",
-      "list": "solar 20,402.4 MW, storage 12,978.2 MW, wind 8,271.9 MW"
+      "mw": "47,989.9",
+      "list": "solar 22,999.5 MW, storage 13,414.7 MW, wind 8,421.9 MW"
      },
-     "source": "U.S. Energy Information Administration, Form EIA-860M, Preliminary Monthly Electric Generator Inventory, October 2026 (public domain)",
+     "source": "U.S. Energy Information Administration, Form EIA-860M, Preliminary Monthly Electric Generator Inventory, November 2026 (public domain)",
      "url": "/data/us/plants.json",
-     "as_of": "October 2026"
+     "as_of": "November 2026"
+    },
+    {
+     "template": "us_added_change",
+     "text": "The previous brief, from the October 2026 release, read 44,796.4 MW (+3193.5 MW).",
+     "values": {
+      "prev_release": "October 2026",
+      "prev": "44,796.4",
+      "delta": 3193.5
+     },
+     "source": "U.S. Energy Information Administration, Form EIA-860M, Preliminary Monthly Electric Generator Inventory, November 2026 (public domain)",
+     "url": "/data/us/plants.json",
+     "as_of": "November 2026"
     },
     {
      "template": "eu_added",
@@ -401,148 +413,185 @@
   }
  ],
  "means": {
-  "BG": {
-   "previous": 324.02,
-   "this": 239.94
-  },
-  "AL": {
-   "previous": 345.15,
-   "this": 265.19
-  },
-  "RS": {
-   "previous": 322.34,
-   "this": 247.96
-  },
-  "MK": {
-   "previous": 332.98,
-   "this": 261.82
+  "AT": {
+   "previous": 217.69,
+   "this": 129.23
   },
   "SI": {
-   "previous": 279.48,
-   "this": 212.91
-  },
-  "ES": {
-   "previous": 207.81,
-   "this": 142.51
-  },
-  "PT": {
-   "previous": 210.32,
-   "this": 145.97
-  },
-  "PL": {
-   "previous": 235.49,
-   "this": 172.0
-  },
-  "ME": {
-   "previous": 298.97,
-   "this": 238.3
-  },
-  "FR": {
-   "previous": 199.85,
-   "this": 142.73
-  },
-  "AT": {
-   "previous": 273.94,
-   "this": 217.69
-  },
-  "CZ": {
-   "previous": 238.93,
-   "this": 184.42
-  },
-  "LT": {
-   "previous": 215.1,
-   "this": 172.21
-  },
-  "EE": {
-   "previous": 181.15,
-   "this": 139.66
+   "previous": 212.91,
+   "this": 128.35
   },
   "SE4": {
-   "previous": 203.33,
-   "this": 163.22
+   "previous": 163.22,
+   "this": 78.95
   },
-  "BE": {
-   "previous": 196.89,
-   "this": 160.34
+  "AL": {
+   "previous": 265.19,
+   "this": 181.9
   },
-  "DK1": {
-   "previous": 195.94,
-   "this": 165.23
+  "LT": {
+   "previous": 172.21,
+   "this": 89.35
   },
-  "SE3": {
-   "previous": 158.73,
-   "this": 131.26
+  "RS": {
+   "previous": 247.96,
+   "this": 171.53
   },
-  "CH": {
-   "previous": 233.64,
-   "this": 207.04
+  "ME": {
+   "previous": 238.3,
+   "this": 162.77
   },
   "LV": {
-   "previous": 188.75,
-   "this": 162.31
+   "previous": 162.31,
+   "this": 87.51
   },
-  "NO2": {
-   "previous": 196.02,
-   "this": 169.69
+  "BG": {
+   "previous": 239.94,
+   "this": 165.98
   },
-  "IT-Centre-South": {
-   "previous": 234.4,
-   "this": 209.03
+  "CH": {
+   "previous": 207.04,
+   "this": 133.54
   },
-  "IT-Centre-North": {
-   "previous": 234.55,
-   "this": 209.62
+  "DK1": {
+   "previous": 165.23,
+   "this": 92.38
   },
-  "IT-North": {
-   "previous": 234.55,
-   "this": 209.62
+  "SE3": {
+   "previous": 131.26,
+   "this": 61.08
   },
-  "NO1": {
-   "previous": 195.39,
-   "this": 170.56
+  "CZ": {
+   "previous": 184.42,
+   "this": 117.36
   },
-  "IT-Sardinia": {
-   "previous": 230.93,
-   "this": 206.3
+  "EE": {
+   "previous": 139.66,
+   "this": 81.23
   },
-  "IT-Calabria": {
-   "previous": 225.16,
-   "this": 200.73
+  "PL": {
+   "previous": 172.0,
+   "this": 115.19
   },
-  "IT-South": {
-   "previous": 225.16,
-   "this": 200.73
-  },
-  "IT-Sicily": {
-   "previous": 226.07,
-   "this": 201.99
-  },
-  "NO5": {
-   "previous": 194.65,
-   "this": 172.08
-  },
-  "NO3": {
-   "previous": 161.43,
-   "this": 146.58
+  "BE": {
+   "previous": 160.34,
+   "this": 104.21
   },
   "FI": {
-   "previous": 102.14,
-   "this": 88.83
-  },
-  "SE1": {
-   "previous": 80.37,
-   "this": 77.13
-  },
-  "NO4": {
-   "previous": 41.76,
-   "this": 40.13
+   "previous": 88.83,
+   "this": 39.69
   },
   "SE2": {
-   "previous": 86.01,
-   "this": 85.15
+   "previous": 85.15,
+   "this": 39.73
+  },
+  "FR": {
+   "previous": 142.73,
+   "this": 100.47
+  },
+  "SE1": {
+   "previous": 77.13,
+   "this": 36.65
+  },
+  "NO3": {
+   "previous": 146.58,
+   "this": 107.59
+  },
+  "PT": {
+   "previous": 145.97,
+   "this": 107.96
+  },
+  "NO2": {
+   "previous": 169.69,
+   "this": 131.69
+  },
+  "ES": {
+   "previous": 142.51,
+   "this": 107.96
+  },
+  "IT-Calabria": {
+   "previous": 200.73,
+   "this": 167.37
+  },
+  "IT-South": {
+   "previous": 200.73,
+   "this": 167.37
+  },
+  "IT-Sicily": {
+   "previous": 201.99,
+   "this": 169.32
+  },
+  "IT-Centre-North": {
+   "previous": 209.62,
+   "this": 178.65
+  },
+  "IT-North": {
+   "previous": 209.62,
+   "this": 178.65
+  },
+  "IT-Centre-South": {
+   "previous": 209.03,
+   "this": 178.44
+  },
+  "IT-Sardinia": {
+   "previous": 206.3,
+   "this": 176.58
+  },
+  "NO1": {
+   "previous": 170.56,
+   "this": 142.29
+  },
+  "NO5": {
+   "previous": 172.08,
+   "this": 144.4
+  },
+  "NO4": {
+   "previous": 40.13,
+   "this": 30.75
   }
  },
  "carry": {
+  "offline_mw": 95148.5,
+  "offline_at": "2026-12-30T10:54:00+00:00",
+  "queues": {
+   "CAISO": {
+    "active": 255,
+    "active_mw": 72949.7,
+    "read": "2026-12-29"
+   },
+   "ERCOT": {
+    "active": 1173,
+    "active_mw": 311871.2,
+    "read": "2026-12-29"
+   },
+   "MISO": {
+    "active": 1054,
+    "active_mw": 198148.1,
+    "read": "2026-12-29"
+   },
+   "SPP": {
+    "active": 209,
+    "active_mw": 53147.9,
+    "read": "2026-12-29"
+   },
+   "ISO-NE": {
+    "active": 49,
+    "active_mw": 9205.9,
+    "read": "2026-12-29"
+   },
+   "NYISO": {
+    "active": 234,
+    "active_mw": 36475.9,
+    "read": "2026-10-19"
+   }
+  },
+  "us_added": {
+   "year": 2026,
+   "mw": 47989.9,
+   "release": "November 2026"
+  }
+ },
+ "carry_previous": {
   "offline_mw": 84957.9,
   "offline_at": "2026-12-23T11:45:00+00:00",
   "queues": {
@@ -570,47 +619,6 @@
     "active": 50,
     "active_mw": 9225.9,
     "read": "2026-12-22"
-   },
-   "NYISO": {
-    "active": 234,
-    "active_mw": 36475.9,
-    "read": "2026-10-19"
-   }
-  },
-  "us_added": {
-   "year": 2026,
-   "mw": 44796.4,
-   "release": "October 2026"
-  }
- },
- "carry_previous": {
-  "offline_mw": 96884.9,
-  "offline_at": "2026-12-16T17:25:00+00:00",
-  "queues": {
-   "CAISO": {
-    "active": 257,
-    "active_mw": 73549.7,
-    "read": "2026-12-16"
-   },
-   "ERCOT": {
-    "active": 1173,
-    "active_mw": 311871.2,
-    "read": "2026-12-16"
-   },
-   "MISO": {
-    "active": 1045,
-    "active_mw": 208797.9,
-    "read": "2026-12-16"
-   },
-   "SPP": {
-    "active": 209,
-    "active_mw": 53147.9,
-    "read": "2026-12-16"
-   },
-   "ISO-NE": {
-    "active": 50,
-    "active_mw": 9225.9,
-    "read": "2026-12-08"
    },
    "NYISO": {
     "active": 234,
