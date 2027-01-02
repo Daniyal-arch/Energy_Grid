@@ -1,0 +1,657 @@
+{
+ "source": "ENTSO-E Transparency Platform",
+ "fetched": "2027-01-02T11:38:21+00:00",
+ "eu": null,
+ "countries": {
+  "AL": {
+   "ts": "2027-01-02T11:15:00+00:00",
+   "load_mw": 1092.1,
+   "renewable_share_of_generation": null,
+   "generation_mw": {}
+  },
+  "AT": {
+   "ts": "2027-01-02T10:30:00+00:00",
+   "load_mw": 7554.4,
+   "renewable_share_of_generation": 80.2,
+   "generation_mw": {
+    "bio": 396.0,
+    "coal": 0.0,
+    "gas": 338.4,
+    "hydro": 3671.6,
+    "oil": 0.0,
+    "other": 22.1,
+    "solar": 1004.0,
+    "wind": 884.0
+   }
+  },
+  "BA": {
+   "ts": "2027-01-02T10:45:00+00:00",
+   "load_mw": 1159.4,
+   "renewable_share_of_generation": 50.1,
+   "generation_mw": {
+    "coal": 727.0,
+    "hydro": 674.0,
+    "other": 0.0,
+    "solar": 5.0,
+    "wind": 51.9
+   }
+  },
+  "BE": {
+   "ts": "2027-01-02T10:45:00+00:00",
+   "load_mw": 10714.4,
+   "renewable_share_of_generation": 47.9,
+   "generation_mw": {
+    "bio": 237.7,
+    "gas": 909.8,
+    "hydro": 15.0,
+    "nuclear": 2082.2,
+    "oil": 0.0,
+    "other": 390.6,
+    "solar": 1873.0,
+    "wind": 1318.9
+   }
+  },
+  "BG": {
+   "ts": "2027-01-02T08:45:00+00:00",
+   "load_mw": 3851.1,
+   "renewable_share_of_generation": null,
+   "generation_mw": {}
+  },
+  "CH": {
+   "ts": "2027-01-02T09:45:00+00:00",
+   "load_mw": 7403.9,
+   "renewable_share_of_generation": 40.1,
+   "generation_mw": {
+    "hydro": 2641.1,
+    "nuclear": 2711.7,
+    "solar": 449.3,
+    "wind": 20.4
+   }
+  },
+  "CZ": {
+   "ts": "2027-01-02T11:15:00+00:00",
+   "load_mw": 7403.6,
+   "renewable_share_of_generation": 19.5,
+   "generation_mw": {
+    "bio": 329.7,
+    "coal": 3375.4,
+    "gas": 278.0,
+    "hydro": 169.0,
+    "nuclear": 3514.2,
+    "oil": 5.0,
+    "other": 338.1,
+    "solar": 816.9,
+    "wind": 212.6
+   }
+  },
+  "DE": {
+   "ts": "2027-01-02T03:15:00+00:00",
+   "load_mw": 39750.4,
+   "renewable_share_of_generation": 0.0,
+   "generation_mw": {
+    "gas": 329.7
+   }
+  },
+  "EE": {
+   "ts": "2027-01-02T10:45:00+00:00",
+   "load_mw": 1013.1,
+   "renewable_share_of_generation": 72.7,
+   "generation_mw": {
+    "bio": 72.3,
+    "coal": 17.7,
+    "gas": 70.0,
+    "hydro": 0.7,
+    "other": 0.0,
+    "solar": 25.4,
+    "wind": 198.2
+   }
+  },
+  "ES": {
+   "ts": "2027-01-02T11:00:00+00:00",
+   "load_mw": 28176.0,
+   "renewable_share_of_generation": 72.7,
+   "generation_mw": {
+    "bio": 448.0,
+    "coal": 0.0,
+    "gas": 2396.0,
+    "hydro": 1292.0,
+    "nuclear": 7104.0,
+    "oil": 8.0,
+    "other": 76.0,
+    "solar": 6668.0,
+    "wind": 17964.0
+   }
+  },
+  "FI": {
+   "ts": "2027-01-02T10:45:00+00:00",
+   "load_mw": 10587.0,
+   "renewable_share_of_generation": 58.2,
+   "generation_mw": {
+    "bio": 1283.3,
+    "coal": 200.6,
+    "gas": 0.7,
+    "hydro": 1909.2,
+    "nuclear": 4240.8,
+    "oil": 0.0,
+    "other": 308.2,
+    "solar": 49.3,
+    "wind": 3283.0
+   }
+  },
+  "FR": {
+   "ts": "2027-01-02T10:45:00+00:00",
+   "load_mw": 61670.9,
+   "renewable_share_of_generation": 26.2,
+   "generation_mw": {
+    "bio": 654.2,
+    "gas": 1786.6,
+    "hydro": 6130.5,
+    "nuclear": 47494.3,
+    "oil": 46.2,
+    "other": 4.4,
+    "solar": 6363.5,
+    "wind": 4926.9
+   }
+  },
+  "GR": {
+   "ts": "2027-01-02T11:00:00+00:00",
+   "load_mw": 5802.0,
+   "renewable_share_of_generation": 86.5,
+   "generation_mw": {
+    "coal": 297.0,
+    "gas": 847.0,
+    "hydro": 122.0,
+    "oil": 0.0,
+    "other": 0.0,
+    "solar": 4882.0,
+    "wind": 2297.0
+   }
+  },
+  "HR": {
+   "ts": "2027-01-02T11:15:00+00:00",
+   "load_mw": 2441.6,
+   "renewable_share_of_generation": 77.1,
+   "generation_mw": {
+    "bio": 77.6,
+    "coal": 0.0,
+    "gas": 510.0,
+    "hydro": 797.6,
+    "oil": 0.0,
+    "other": 36.4,
+    "solar": 86.4,
+    "wind": 1123.2
+   }
+  },
+  "HU": {
+   "ts": "2027-01-02T08:45:00+00:00",
+   "load_mw": 5303.5,
+   "renewable_share_of_generation": 18.1,
+   "generation_mw": {
+    "bio": 163.6,
+    "coal": 100.3,
+    "gas": 269.3,
+    "hydro": 31.2,
+    "nuclear": 1954.5,
+    "oil": 0.0,
+    "other": 70.3,
+    "solar": 284.5,
+    "wind": 43.3
+   }
+  },
+  "IE": {
+   "ts": "2027-01-02T10:45:00+00:00",
+   "load_mw": 4482.6,
+   "renewable_share_of_generation": 52.4,
+   "generation_mw": {
+    "coal": 93.8,
+    "gas": 1587.8,
+    "hydro": 99.7,
+    "oil": 0.0,
+    "other": 0.0,
+    "solar": 0.0,
+    "wind": 1771.0
+   }
+  },
+  "IT": {
+   "ts": "2027-01-02T08:30:00+00:00",
+   "load_mw": 28620.0,
+   "renewable_share_of_generation": 63.7,
+   "generation_mw": {
+    "bio": 650.0,
+    "gas": 5963.0,
+    "hydro": 2374.0,
+    "other": 2810.0,
+    "solar": 3214.0,
+    "wind": 7544.0
+   }
+  },
+  "LT": {
+   "ts": "2027-01-02T11:00:00+00:00",
+   "load_mw": 1628.6,
+   "renewable_share_of_generation": 78.5,
+   "generation_mw": {
+    "bio": 130.2,
+    "gas": 389.6,
+    "hydro": 50.6,
+    "other": 43.5,
+    "solar": 12.7,
+    "wind": 1916.3
+   }
+  },
+  "LU": {
+   "ts": "2027-01-02T09:45:00+00:00",
+   "load_mw": 616.0,
+   "renewable_share_of_generation": 87.4,
+   "generation_mw": {
+    "bio": 47.8,
+    "gas": 11.0,
+    "hydro": 6.0,
+    "solar": 32.4,
+    "wind": 78.0
+   }
+  },
+  "LV": {
+   "ts": "2027-01-02T10:45:00+00:00",
+   "load_mw": 880.0,
+   "renewable_share_of_generation": 95.0,
+   "generation_mw": {
+    "bio": 18.0,
+    "gas": 0.0,
+    "hydro": 788.0,
+    "other": 64.0,
+    "solar": 56.0,
+    "wind": 350.0
+   }
+  },
+  "ME": {
+   "ts": "2027-01-01T22:45:00+00:00",
+   "load_mw": 398.2,
+   "renewable_share_of_generation": 56.4,
+   "generation_mw": {
+    "coal": 201.8,
+    "hydro": 139.7,
+    "wind": 121.8
+   }
+  },
+  "MK": {
+   "ts": "2027-01-01T22:45:00+00:00",
+   "load_mw": 1066.5,
+   "renewable_share_of_generation": 25.2,
+   "generation_mw": {
+    "coal": 257.4,
+    "gas": 174.9,
+    "hydro": 133.0,
+    "oil": 0.0,
+    "solar": 0.0,
+    "wind": 12.2
+   }
+  },
+  "NL": {
+   "ts": "2027-01-02T10:45:00+00:00",
+   "load_mw": 10389.5,
+   "renewable_share_of_generation": 38.1,
+   "generation_mw": {
+    "bio": 421.2,
+    "coal": 400.5,
+    "gas": 2296.2,
+    "hydro": 0.0,
+    "nuclear": 484.1,
+    "other": 257.8,
+    "solar": 53.4,
+    "wind": 1756.2
+   }
+  },
+  "NO": {
+   "ts": "2027-01-02T10:45:00+00:00",
+   "load_mw": 19498.0,
+   "renewable_share_of_generation": 96.4,
+   "generation_mw": {
+    "bio": 26.7,
+    "gas": 220.4,
+    "hydro": 14548.2,
+    "other": 75.4,
+    "solar": 0.1,
+    "wind": 339.0
+   }
+  },
+  "PL": {
+   "ts": "2027-01-02T10:15:00+00:00",
+   "load_mw": 17729.5,
+   "renewable_share_of_generation": 45.9,
+   "generation_mw": {
+    "bio": 190.5,
+    "coal": 8112.1,
+    "gas": 2153.1,
+    "hydro": 280.1,
+    "oil": 175.0,
+    "other": 354.4,
+    "solar": 1532.1,
+    "wind": 7184.2
+   }
+  },
+  "PT": {
+   "ts": "2027-01-02T10:45:00+00:00",
+   "load_mw": 6115.1,
+   "renewable_share_of_generation": 88.2,
+   "generation_mw": {
+    "bio": 317.6,
+    "coal": 0.0,
+    "gas": 592.3,
+    "hydro": 331.3,
+    "other": 15.1,
+    "solar": 351.4,
+    "wind": 4219.7
+   }
+  },
+  "RO": {
+   "ts": "2027-01-02T11:15:00+00:00",
+   "load_mw": 5002.0,
+   "renewable_share_of_generation": 44.3,
+   "generation_mw": {
+    "bio": 50.0,
+    "coal": 426.0,
+    "gas": 1657.0,
+    "hydro": 932.0,
+    "nuclear": 1228.0,
+    "other": 29.0,
+    "solar": 1058.0,
+    "wind": 613.0
+   }
+  },
+  "RS": {
+   "ts": "2027-01-02T08:45:00+00:00",
+   "load_mw": 4106.0,
+   "renewable_share_of_generation": 72.9,
+   "generation_mw": {
+    "bio": 102.0,
+    "coal": 556.0,
+    "gas": 64.0,
+    "hydro": 1054.0,
+    "other": 62.0,
+    "wind": 675.1
+   }
+  },
+  "SE": {
+   "ts": "2027-01-02T10:30:00+00:00",
+   "load_mw": 20213.0,
+   "renewable_share_of_generation": 63.1,
+   "generation_mw": {
+    "gas": 1.3,
+    "hydro": 11320.9,
+    "nuclear": 5959.0,
+    "other": 1378.0,
+    "solar": 54.1,
+    "wind": 1156.6
+   }
+  },
+  "SI": {
+   "ts": "2027-01-02T10:45:00+00:00",
+   "load_mw": 1475.8,
+   "renewable_share_of_generation": 33.2,
+   "generation_mw": {
+    "bio": 18.4,
+    "coal": 457.5,
+    "gas": 143.5,
+    "hydro": 586.7,
+    "nuclear": 703.1,
+    "oil": 0.0,
+    "other": 1.9,
+    "solar": 39.4,
+    "wind": 2.4
+   }
+  },
+  "SK": {
+   "ts": "2027-01-02T10:45:00+00:00",
+   "load_mw": 3261.0,
+   "renewable_share_of_generation": 18.8,
+   "generation_mw": {
+    "bio": 100.3,
+    "coal": 11.2,
+    "gas": 192.5,
+    "hydro": 505.2,
+    "nuclear": 2605.9,
+    "oil": 103.6,
+    "other": 167.7,
+    "solar": 53.7,
+    "wind": 1.0
+   }
+  },
+  "GB": {
+   "ts": "2027-01-02T11:15:00+00:00",
+   "load_mw": 30595.0,
+   "renewable_share_of_generation": 56.9,
+   "generation_mw": {
+    "bio": 2629.0,
+    "coal": 0.0,
+    "gas": 4917.0,
+    "hydro": 1044.0,
+    "nuclear": 4694.0,
+    "oil": 0.0,
+    "other": 638.0,
+    "wind": 10815.0
+   }
+  }
+ },
+ "day_ahead_prices": {
+  "AL": {
+   "country": "AL",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 45.0
+  },
+  "AT": {
+   "country": "AT",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 119.88
+  },
+  "BE": {
+   "country": "BE",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 128.27
+  },
+  "BG": {
+   "country": "BG",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 118.73
+  },
+  "CH": {
+   "country": "CH",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 131.35
+  },
+  "CZ": {
+   "country": "CZ",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 117.28
+  },
+  "DE-LU": {
+   "country": "DE",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 123.48
+  },
+  "DK1": {
+   "country": "DK",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 130.87
+  },
+  "DK2": {
+   "country": "DK",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 122.81
+  },
+  "EE": {
+   "country": "EE",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 99.76
+  },
+  "ES": {
+   "country": "ES",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 8.74
+  },
+  "FI": {
+   "country": "FI",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 99.71
+  },
+  "FR": {
+   "country": "FR",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 126.17
+  },
+  "GR": {
+   "country": "GR",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 0.98
+  },
+  "HR": {
+   "country": "HR",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 119.45
+  },
+  "HU": {
+   "country": "HU",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 118.53
+  },
+  "IE-SEM": {
+   "country": "IE",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 167.35
+  },
+  "IT-North": {
+   "country": "IT",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 155.89
+  },
+  "IT-Centre-North": {
+   "country": "IT",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 155.89
+  },
+  "IT-Centre-South": {
+   "country": "IT",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 155.89
+  },
+  "IT-South": {
+   "country": "IT",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 1.0
+  },
+  "IT-Calabria": {
+   "country": "IT",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 1.0
+  },
+  "IT-Sicily": {
+   "country": "IT",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 1.0
+  },
+  "IT-Sardinia": {
+   "country": "IT",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 155.89
+  },
+  "LT": {
+   "country": "LT",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 99.76
+  },
+  "LV": {
+   "country": "LV",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 99.76
+  },
+  "ME": {
+   "country": "ME",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 57.08
+  },
+  "MK": {
+   "country": "MK",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 55.07
+  },
+  "NL": {
+   "country": "NL",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 130.3
+  },
+  "NO1": {
+   "country": "NO",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 157.12
+  },
+  "NO2": {
+   "country": "NO",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 150.08
+  },
+  "NO3": {
+   "country": "NO",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 179.58
+  },
+  "NO4": {
+   "country": "NO",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 32.01
+  },
+  "NO5": {
+   "country": "NO",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 158.74
+  },
+  "PL": {
+   "country": "PL",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 117.26
+  },
+  "PT": {
+   "country": "PT",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 8.74
+  },
+  "RO": {
+   "country": "RO",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 118.71
+  },
+  "RS": {
+   "country": "RS",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 74.24
+  },
+  "SE1": {
+   "country": "SE",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 98.25
+  },
+  "SE2": {
+   "country": "SE",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 113.48
+  },
+  "SE3": {
+   "country": "SE",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 119.31
+  },
+  "SE4": {
+   "country": "SE",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 122.11
+  },
+  "SI": {
+   "country": "SI",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 119.7
+  },
+  "SK": {
+   "country": "SK",
+   "ts": "2027-01-02T11:30:00+00:00",
+   "eur_mwh": 118.09
+  }
+ }
+}

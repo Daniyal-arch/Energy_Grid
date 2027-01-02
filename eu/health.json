@@ -1,0 +1,11 @@
+{
+ "fetched": "2027-01-02T11:38:21+00:00",
+ "entsoe_requests": {
+  "200": 260,
+  "HTTP 599": 2,
+  "no data": 7
+ },
+ "countries": 32,
+ "borders": 77,
+ "price_zones": 44
+}
